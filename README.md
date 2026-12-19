@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://github.com/sud3ni">
-    <img src="https://img.shields.io/badge/GitHub-muffag-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-sud3ni-181717?style=for-the-badge&logo=github" />
   </a>
   <img src="https://img.shields.io/badge/Location-Sudan-008000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Focus-Technology-00D9FF?style=for-the-badge" />
