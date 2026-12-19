@@ -2,7 +2,7 @@
 <div align="center">
 
 
-### Software Developer | MIS Graduate | Cybersecurity Enthusiast | AI Explorer
+### Software Developer| Cybersecurity Enthusiast | AI Explorer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Digital+Solutions;Exploring+Cybersecurity+%26+AI;Developing+Technology+for+Impact;Passionate+about+Innovation" alt="Typing SVG" />
 
@@ -22,25 +22,23 @@
 
 **English**
 
-I am a Management Information Systems graduate with a strong interest in software development, cybersecurity, artificial intelligence, and digital transformation.
+I am a graduate with a strong interest in software development, cybersecurity, artificial intelligence, and digital transformation.
 
 I enjoy building practical technology solutions that address real-world challenges, particularly in digital services, information systems, and secure applications.
 
 My goal is to contribute to technological innovation and digital development in Sudan and beyond.
 
 **العربية**
+ الاصطناعي والتحول الرقمي.
 
-خريج نظم المعلومات الإدارية، مهتم بتطوير البرمجيات والأمن السيبراني والذكاء الاصطناعي والتحول الرقمي.
+أهتم ببناء حلول تقنية عملية لمعالجة التحديات الواقعية، خصوصاً في مجال الخدمات الرقمية  والتطبيقات الآمنة.
 
-أهتم ببناء حلول تقنية عملية لمعالجة التحديات الواقعية، خصوصاً في مجال الخدمات الرقمية ونظم المعلومات والتطبيقات الآمنة.
-
-أسعى إلى المساهمة في الابتكار التقني والتطوير الرقمي في السودان وخارجه.
+أسعى إلى المساهمة في الابتكار التقني والتطوير الرقمي .
 
 ---
 
 ## Education & Interests | التعليم والاهتمامات
 
-- Bachelor's Degree in Management Information Systems.
 - Cybersecurity and Information Security.
 - Artificial Intelligence and Data Science.
 - Software Engineering and Web Development.
@@ -78,33 +76,6 @@ My goal is to contribute to technological innovation and digital development in 
 
 ---
 
-## Featured Projects | أبرز المشاريع
-
-### 1. CyberSudan
-**Digital Security Initiative**
-
-A digital initiative focused on cybersecurity awareness and building a safer digital environment.
-
-- Website: soon..
-- Repository: soon..
-
-### 2. Jisr | جسر
-**Graduate Opportunities Platform**
-
-A bilingual platform designed to connect graduates with training and cooperation opportunities.
-
-- Website: soon.
-- Repository: soon..
-
-
-### 3. Bank Transaction Verification
-**Financial Technology & Fraud Prevention**
-
-A project concept designed to help merchants verify bank transactions by matching transaction references and amounts.
-
-- Status: In Development
-
----
 
 ##  GitHub Statistics
 
@@ -147,7 +118,5 @@ I am interested in technology projects, collaboration, research, and opportuniti
 <div align="center">
 
 ### "Building technology. Creating opportunities. Shaping the future."
-
-**Made with passion in Sudan 🇸🇩**
 
 </div>
