@@ -22,7 +22,7 @@
 
 **English**
 
-I am a graduate with a strong interest in software development, cybersecurity, artificial intelligence, and digital transformation.
+I am a strong interest in software development, cybersecurity, artificial intelligence, and digital transformation.
 
 I enjoy building practical technology solutions that address real-world challenges, particularly in digital services, information systems, and secure applications.
 
