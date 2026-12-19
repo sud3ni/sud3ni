@@ -7,7 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Digital+Solutions;Exploring+Cybersecurity+%26+AI;Developing+Technology+for+Impact;Passionate+about+Innovation" alt="Typing SVG" />
 
 <p>
-  <a href="https://github.com/muffag">
+  <a href="https://github.com/sud3ni">
     <img src="https://img.shields.io/badge/GitHub-muffag-181717?style=for-the-badge&logo=github" />
   </a>
   <img src="https://img.shields.io/badge/Location-Sudan-008000?style=for-the-badge" />
